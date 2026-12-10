@@ -143,18 +143,34 @@ The first of two "skilling bosses" added to the game thus far (I think a third o
 The other skilling boss, this one is a big water elemental that you shoot fish at from these pirate ships. I don't really know how it works. But it's fun and has some useful unique items, while providing pretty good Fishing XP.
 
 
-**Farming guild**
+**Farming Guild**
+
+Not really an activity but an area to be aware of. Easily accessible with either a skill's necklace or by using a fairy ring nearby. Lots of different patches to train Farming in, and you can do Farming contracts to get lots of seeds as well. 
 
 
 
 ## Combat and bosses
-wip
 
-moons
+If you want to train combat actively, then I'd recommend looking into Slayer. The skill is similar to what WoW quests are - go to a place and kill an arbitrary amount of a specific enemy. Some enemies require specialised equipment or have unique mechanics/requirements. As you train the skill further, you unlock stronger enemies that reward better loot. Progressing Slayer will help a lot with improving your combat levels in general and eventually starting to make good money from combat. Doing the *Porcine of Interest* quest I mentioned above is a good introduction to Slayer; after that [check out the Wiki](https://oldschool.runescape.wiki/w/Slayer_Master) to find out which Slayer Master you should be getting assignments from. 
 
-titans
 
-scurrius
+If you want to train combat more idly/on the side, the classic enemies to go for are Crabs. For some reason, they've always been the go-to NPC in this game with high health (so you can hit them for a long time) and low damage output. The old school option is rock crabs in Rellekka, but I'd say either sand crabs in Zeah or the Jewelled Crab in Varlamore, which lets you afk for like 5 whole minutes just hitting it. There's also ammonite crabs on Fossil Island. just [investigate crabs](https://oldschool.runescape.wiki/w/Crab_(disambiguation)) in general.
+
+
+OSRS has a ton of bosses, but unfortunately many of them are gated behind higher combat stats and access to expensive gear. I would say that **the absolute minimum requirement for most bosses in the game is 43 Prayer**, which unlocks the protection prayers for the whole combat triangle. Much of PVM is designed around having these three prayers unlocked. Jagex is working to slowly close the gap between the late and early-mid game side of PVM, and progression in this game is meaningful enough that working on anything will help you get closer to trying end game challenges, but in the meantime here's some stuff to work towards:
+
+Scurrius is **the** early game boss, particularly when fought either in a private instance or when you have a little group of people. He provides bonus combat XP when fighting him, has a couple of mechanics that teach you typical combat patterns, and drops a unique item that lets you craft a weapon that helps you fight him more effectively.
+
+If you wanted to, you could check out the Barrows Brothers, one of the oldest bosses in the game. They don't really have any mechanics, but they provide an opportunity to train your Magic and have a chance at some nice drops in the form of their unique armour sets. 
+
+
+Working towards fighting the Perilous Moons is a good early-mid-game goal - it's a fun fight that has really good unique loot and provides a great jumping off point to start exploring the rest of the game. You'd use a set of Barrows armour here alongside some early-midgame weapons like a Dragon scimitar (which you could buy or farm yourself).
+
+The Royal Titans are probably next up on the list, and they have a fun fight with interesting mechanics that also offers a chance to get some nice big loot drops.
+
+
+It's also really important to make a visit to the Warriors Guild when you get a total of 130 Attack and Strength levels. Here you can unlock the Dragon Defender, which is an offhand item that will become your go-to for much of the game.
+
 
 
 ## Resources and other

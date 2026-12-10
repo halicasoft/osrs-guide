@@ -4,6 +4,7 @@ There's a lot to do in this game, and people tend to break it down between more 
 
 The game is also played differently depending on if you are a 'main' or if you are an ironman (meaning you can't trade with other players). I'll try and write this from a main perspective, but I have exclusively played ironman since like 2020 so take it with a bit of a grain of salt, I guess.
 
+There's a ton of stuff referenced in this guide and it may be a bit overwhelming. If there's something I describe in here and it sounds interesting, I'd recommend just searching it on the wiki. It's an incredible resource and it'll have everything you need to get started with that specific thing on there.
 ## Quests
 
 ### Tentpole Quests
@@ -21,17 +22,19 @@ One of the oldest quests in the game, it takes you around the houses a bit, give
 
 **Desert Treasure I**
 
-wip
+Kind of infamous for long it takes and how annoying it is in parts. Unlocks a totally new spellbook (Ancients) that has myriad combat uses. Cool lore as well. 
+
+**The Fremennik Isles**
+
+Unlocks the [Neitiznot helm](https://oldschool.runescape.wiki/w/Helm_of_Neitiznot), which is an all-round tribrid headgear item that will carry you through much of the game.
 
 
 **Recipe for Disaster**
 
-Runescape's 100th quest.  wip
+Runescape's 100th quest. I would say that completing this is the key milestone that puts you out of the early game and into the midgame. It has a ton of skill level and quest completion requirements, and in getting it completed you'll go all over the map and try a bunch of stuff. It's not particularly hard, it's just very in depth. Unlocks the barrows gloves, which are the best hand-slot item for all three combat styles for much of the game. Of everything in this guide, aiming for this will put you in the best position to be able to enjoy everything that OSRS has to offer, be it raiding, endgame bossing, quest/achievement completionism, getting high levels in skills, collection logging (known as clogging), PvP or whatever.
 
 
-**The Fremennik Isles**
 
-wip
 
 ### Miscellaneous unlock quests & diaries
 These are smaller one-off quests that unlock something useful, fun or interesting. Unlike the tentpole quests they don't really have a ton of requirements/are deep into a longer series. I would say that *almost* every quest is 'worth' doing, but some are hiding more notable unlocks than others. It's worth knowing that you can sort quests by many different parameters, like difficulty, length and storyline. Could be good to mess around with the sort if you're looking for something new to check out. At this point, it's also worth mentioning the OSRS wiki's [optimal quest guide](https://oldschool.runescape.wiki/w/Optimal_quest_guide), which provides a suggested order to complete the quests in, alongside some suggested skilling milestones to hit. This is an incredibly good resource, but I understand some people won't want to follow a strict order of operations.
@@ -54,7 +57,7 @@ Not a quest, but it's worth talking about the diary system briefly. Achievements
 
 **Pandemonium**
 
-Unlocks the sailing skill.
+Unlocks the Sailing skill. Sailing is the newest and maybe most in-depth skill in the game. It's pretty fun and has radically change the dynamic of the world map. I can't really picture how a new player would experience it, since I played the game for many years before Sailing was introduced, but I think it'd be awesome when starting out fresh.
 
 
 **Daddy's Home**
@@ -64,7 +67,7 @@ Provides a nice introduction to player-owned housing.
 
 **Druidic Ritual**
 
-Unlocks the herblore skill.
+Unlocks the Herblore skill.
 
 
 **Fairytale I and II**
@@ -129,7 +132,7 @@ The skills in OSRS range from extremely useful (Magic) all the way to completely
 
 A social way to train Woodcutting. Go to one of the designated Forestry worlds (I think one of them is 444, check the launcher) and visit one of the main hub areas - Draynor Village is the first one in the line of progression, but later on you can check out Seers Village and a few others. Forestry combines various minigame events with regular woodcutting training, but it encourages a lot of people to gather in one place, so it's more social. Has its own collection of unique items to unlock.
 
-**Giant's foundry**
+**Giant's Foundry**
 
 A fun Smithing activity that I think is reasonably profitable. Basically you make these bigass swords for giants on commission. Quick to unlock.
 
@@ -140,8 +143,11 @@ The first of two "skilling bosses" added to the game thus far (I think a third o
 
 **Tempoross**
 
-The other skilling boss, this one is a big water elemental that you shoot fish at from these pirate ships. I don't really know how it works. But it's fun and has some useful unique items, while providing pretty good Fishing XP.
+The other skilling boss, this one is a big water elemental that you shoot fish at from these pirate ships. I don't really remember how that helps to defeat the water elemental. But it's fun and has some useful unique items, while providing pretty good Fishing XP.
 
+**Hunter Rumours**
+
+Kind of like Slayer tasks for Hunter, these were added to Varlamore and provide a newer and more rewarding way to train Hunter.
 
 **Farming Guild**
 
@@ -174,13 +180,13 @@ It's also really important to make a visit to the Warriors Guild when you get a 
 
 
 ## Resources and other
-Optimal quest guide
+Go do the [Stronghold of Security](https://oldschool.runescape.wiki/w/Stronghold_of_Security), it's a free 10k gold with no other requirements.
 
-Runelite plugin recommendations
+Look at the wiki
 
-ardy easy diary
-
-stronghold of security
+Runelite plugin recommendations - to do
 
 
 
+## Changelog
+- 10-12-2026: guide created and initial updates

@@ -1,10 +1,11 @@
 # I started playing Old School Runescape and I don't know what to do
 This is a guide for people starting OSRS who are a bit lost on what to do next.
-There's a lot to do in this game, and people tend to break it down between more 'active' and 'afk' activities. 'afk' in runescape doesn't really mean 'afk', it means that something requires less clicking; people often like to pair these kinds of less intensive activities with doing something else (like watching tv/films/youtube videos or even playing another game). i often watch podcasts while doing something like fishing or woodcutting.
 
-The game is also played differently depending on if you are a 'main' or if you are an ironman (meaning you can't trade with other players). I'll try and write this from a main perspective, but I have exclusively played ironman since like 2020 so take it with a bit of a grain of salt, I guess.
+The game is played differently depending on if you are a 'main' or if you are an ironman (meaning you can't trade with other players). I'll try and write this from a main perspective, but I have exclusively played ironman since like 2020 so take it with a bit of a grain of salt, I guess.
 
-There's a ton of stuff referenced in this guide and it may be a bit overwhelming. If there's something I describe in here and it sounds interesting, I'd recommend just searching it on the wiki. It's an incredible resource and it'll have everything you need to get started with that specific thing on there.
+There's a ton of stuff referenced in this guide and it may be a bit overwhelming. If there's something I describe in here and it sounds interesting, I'd recommend just searching it on the wiki. It's an incredible resource and it'll have everything you need to get started with that specific thing on there. 
+
+People tend to break down the myriad activities in OSRS between more 'active' and 'afk' activities. 'afk' in Runescape doesn't really mean 'afk', it means that something requires less clicking; people often like to pair these kinds of less intensive activities with doing something else (like watching tv/films/youtube videos or even playing another game). I often watch podcasts while doing something like fishing or woodcutting.
 ## Quests
 
 ### Tentpole Quests
@@ -186,7 +187,7 @@ Look at the wiki
 
 Runelite plugin recommendations - to do
 
-
+Add me if you have any questions. my username is "halica".
 
 ## Changelog
 - 10-12-2026: guide created and initial updates

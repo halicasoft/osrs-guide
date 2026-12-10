@@ -34,8 +34,7 @@ Runescape's 100th quest.  wip
 wip
 
 ### Miscellaneous unlock quests & diaries
-These are smaller one-off quests that unlock something useful, fun or interesting. Unlike the tentpole quests they don't really have a ton of requirements/are deep into a longer series. I would say that *almost* every quest is 'worth' doing, but some are hiding more notable unlocks than others. It's worth knowing that you can sort quests by many different parameters, like difficulty, length and storyline. Could be good to mess around with the sort if you're looking for something new to check out.
-
+These are smaller one-off quests that unlock something useful, fun or interesting. Unlike the tentpole quests they don't really have a ton of requirements/are deep into a longer series. I would say that *almost* every quest is 'worth' doing, but some are hiding more notable unlocks than others. It's worth knowing that you can sort quests by many different parameters, like difficulty, length and storyline. Could be good to mess around with the sort if you're looking for something new to check out. At this point, it's also worth mentioning the OSRS wiki's [optimal quest guide](https://oldschool.runescape.wiki/w/Optimal_quest_guide), which provides a suggested order to complete the quests in, alongside some suggested skilling milestones to hit. This is an incredibly good resource, but I understand some people won't want to follow a strict order of operations.
 
 **Waterfall Quest**
 
@@ -49,23 +48,23 @@ This quest is relatively short, has a couple of skill requirements, but unlocks 
 
 **Ardougne Easy Diary**
 
-Not a quest, but it's worth talking about the diary system briefly.
+Not a quest, but it's worth talking about the diary system briefly. Achievements in this game are segmented by region, so Varrock, Falador, Zeah etc all have their own set of achievements contained in a 'diary'. The diaries are split into four tiers - Easy, Medium, Hard and Elite, and each tier offers an upgraded version of a specific wearable item. The Ardougne diary rewards a cloak that has an extremely useful teleport (with unlimited charges) baked in. It's worth getting asap.
 
 
 
 **Pandemonium**
 
-Unlocks the sailing skill
+Unlocks the sailing skill.
 
 
 **Daddy's Home**
 
-Provides an introduction to player-owned housing
+Provides a nice introduction to player-owned housing.
 
 
 **Druidic Ritual**
 
-Unlocks the herblore skill
+Unlocks the herblore skill.
 
 
 **Fairytale I and II**
@@ -90,7 +89,7 @@ Provides an introduction to Slayer, many people's favourite skill, and one that 
 
 **Priest in Peril**
 
-Unlocks the region of Morytania. more to write here
+Unlocks the region of Morytania. There's not a ton to do here in the early game, but it's worth exploring. Fun, spooky area, contains a lot of stuff for once you get a bit further into the game, also home to a good amount of quests.
 
 
 **The Tourist Trap**
@@ -105,12 +104,12 @@ Super short and gives you some decent hitpoints XP.
 
 **Children of the Sun**
 
-Unlocks the region of Varlamore. more to write here
+Unlocks the region of Varlamore. This is one of the newest areas in OSRS, and that recency is reflected in the quality and variety of stuff to do there. Lots of interesting things to check out there.
 
 
 **Client of Kourend**
 
-Unlocks the region of Zeah. more to write here
+Unlocks the region of Zeah. Zeah is absolutely massive, has a central quest chain that's worth following up on, a good diary reward, the Farming and Woodcutting guilds, the firemaking boss Wintertodt, a raid, and some other stuff too.
 
 
 **Bone Voyage**
@@ -119,15 +118,32 @@ Unlocks Fossil Island, which has a nice combat training area, some very useful t
 
 
 ## Making money
-wip
+Okay I don't really know much about making money but I'll try to fill this bit in soon.
+
+
 ## Training skills
-Forestry
 
-Giant's foundry
+The skills in OSRS range from extremely useful (Magic) all the way to completely pointless (Firemaking). There's a lot of ways to train each skill, and usually methods are either profitable (in cash) or give you a better XP rate. It's worth checking the wiki's extensive training suggestions for each skill to take a look. In the mean time, I'd like to recommend some specific skilling activities:
 
-Wintertodt
+**Forestry**
 
-Farming guild
+A social way to train Woodcutting. Go to one of the designated Forestry worlds (I think one of them is 444, check the launcher) and visit one of the main hub areas - Draynor Village is the first one in the line of progression, but later on you can check out Seers Village and a few others. Forestry combines various minigame events with regular woodcutting training, but it encourages a lot of people to gather in one place, so it's more social. Has its own collection of unique items to unlock.
+
+**Giant's foundry**
+
+A fun Smithing activity that I think is reasonably profitable. Basically you make these bigass swords for giants on commission. Quick to unlock.
+
+
+**Wintertodt**
+
+The first of two "skilling bosses" added to the game thus far (I think a third one is coming to the game soon). You train primarily Firemaking (but also a bit of Woodcutting and Fletching) while stoking these large communal fires to fight this giant winter elemental in the north of Zeah. Good XP, decent loot.
+
+**Tempoross**
+
+The other skilling boss, this one is a big water elemental that you shoot fish at from these pirate ships. I don't really know how it works. But it's fun and has some useful unique items, while providing pretty good Fishing XP.
+
+
+**Farming guild**
 
 
 
@@ -147,5 +163,8 @@ Optimal quest guide
 Runelite plugin recommendations
 
 ardy easy diary
+
+stronghold of security
+
 
 
